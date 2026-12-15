@@ -1,9 +1,9 @@
 # Agenda de Eventos
 
-FACET-SNP-310 – Trabalho Final (2026.2)
+Frameworks Modernos para Desenvolvimentos de Sistemas – Avaliação 2 e 3.
 
 ## Integrantes
-- Eduardo Pereira de Faria Dias – @SEU-USUARIO-GITHUB
+- Eduardo Pereira de Faria Dias – @EduardoPereiradeFariaDias
 
 ## Tema, entidades e funcionalidades
 Sistema para organizar eventos (shows, palestras, esportes etc.).
